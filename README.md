@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**nazbaran/nazbaran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Naz! 👋
 
-Here are some ideas to get you started:
+Computer Engineering student at the University of Wisconsin–Madison, pursuing a second major in Computer Sciences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in the intersection of software, hardware, and artificial intelligence.
+
+## 🔭 Currently
+
+- Research & Architecture Team Member at **Agentic AI UW**
+- Exploring memory architectures and retrieval in multi-agent AI systems through the **HiveMind** project
+- Seeking Summer 2027 engineering internship opportunities
+
+## 💻 Technical Skills
+
+**Programming Languages:** Java, LC-3 Assembly  
+**Tools & Platforms:** MATLAB, Arduino IDE  
+**Engineering Fundamentals:** Object-Oriented Programming, Computer Architecture, Digital Logic, Signal Processing
+
+## 🌱 Areas of Interest
+
+- Software Engineering
+- Artificial Intelligence & Multi-Agent Systems
+- Embedded Systems
+- Computer Hardware & Architecture
+
+## 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazbaran)
